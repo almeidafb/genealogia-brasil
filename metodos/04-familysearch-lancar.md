@@ -32,7 +32,7 @@ Lista de navio, de hospedaria ou de censo nomeia a família toda. Criar a mesma 
 
 Exemplo: a lista da hospedaria traz Bento Jatobá, a mulher Rita Curió e quatro filhos. Uma fonte, seis fichas. No motivo de cada uma vai a linha dela: "Rita, mulher, 36 anos".
 
-Testado em 27/12/2026, com uma página de hospedaria e dez pessoas. **Quando engana:** código colado errado anexa à pessoa errada, por isso o passo 4. E a fonte não marca nenhum dado: o evento de chegada continua com "0 fonte" até você marcar em cada ficha.
+Testado em 27/12/2026, com uma página de hospedaria e dez pessoas. **Quando engana:** código colado errado anexa à pessoa errada, por isso o passo 4. E a fonte não marca nenhum dado: o evento de chegada continua com "0 fonte" até você marcar em cada ficha. Dica de [almeidafb](https://github.com/almeidafb), no [PR 57](https://github.com/jotage0410/genealogia-brasil/pull/57).
 
 ## Datas, nomes e lugares
 - Todo dado leva **motivo**: o que o papel mostra e o que é dedução.
