@@ -10,7 +10,7 @@ Em árvore coletiva, outro parente pode ter feito a mesma pessoa com o nome erra
 5. Repita para cada irmão, cada cônjuge e a geração de cima. Onde apareceu uma, costuma haver mais.
 6. **Pelo registro.** Abra a página do registro indexado (o índice, não a imagem) e desça até "Anexado na árvore familiar". Se alguém já usou esse registro como fonte, ali estão o nome, os anos e o código da ficha. Abra a ficha e veja pais, cônjuge e filhos: o ramo pode já estar montado. Sem esse bloco, o registro ainda não é fonte de ninguém, e a procura segue pelos passos de cima.
 
-   Exemplo inventado: o óbito de Rita Curió Jatobá mostra "Anexado na árvore familiar: Rita Curió, 1921–1996". A ficha já tem os pais, os irmãos e o marido, Bento Jatobá. *Engana:* registro anexado à pessoa errada aparece do mesmo jeito, e estar anexado a uma ficha não quer dizer que as outras pessoas do registro tenham ficha. Testado em 28/12/2026, em um óbito de Santa Catarina.
+   Exemplo inventado: o óbito de Rita Curió Jatobá mostra "Anexado na árvore familiar: Rita Curió, 1921–1996". A ficha já tem os pais, os irmãos e o marido, Bento Jatobá. *Engana:* registro anexado à pessoa errada aparece do mesmo jeito, e estar anexado a uma ficha não quer dizer que as outras pessoas do registro tenham ficha. Testado em 28/12/2026, em um óbito de Santa Catarina. Dica de [almeidafb](https://github.com/almeidafb), no [PR 116](https://github.com/jotage0410/genealogia-brasil/pull/116).
 
 ## Decidir
 - Dois dados raros que combinem: nome raro e o mesmo cônjuge, ou os mesmos pais e a data.
